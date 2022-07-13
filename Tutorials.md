@@ -1,4 +1,4 @@
-## Tips for creating a behavioral program.
+## Creating a behavioral program.
 
 ### Must-do
 
