@@ -8,3 +8,5 @@ FORCE2 flexibility allows for training in several paradigms, such as:
 1. Fixed-Ratio.
 2. Progressive Ratio.
 3. Two-armed bandit task.
+
+Code documentation can be found in the documentation page.
