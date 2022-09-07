@@ -1,33 +1,8 @@
 # Welcome to the FORCE2 documentation.
 
-FORCE2 code is written in C++ (examples are written in Arduino).
+FORCE2 source code is written in C++ (examples are written in Arduino).
 
 ## Quick Guide
-
-### Core Functions
-
-* begin(): Initializes all pins, loads the settings, creates new data file, and initializes the levers. 
-* run(bool log_data): Senses the levers, updates the display with lever and trial values. If log_data is true, it logs data to the SD card.
-* readPoke(): Checks whether the nosepoke has been activated.
-* DispenseLeft(): Opens the left pump to dispense a drop of liquid.
-* DispenseRight(): Opens the right pump to dispense a drop of liquid.
-* Tone(): Plays a tone for 200 ms.
-
-### Core trial variables (As used in examples)
-
-* int **trial_window**: Time window (in milliseconds) after the nosepoke in which a trial can be completed
-* int **trial_start**: Time of nosepoke activation
-* int **trial_length**: Time since nosepoke activation
-* int **reqLeft**: Force requirement for a successful trial (left lever)
-* int **reqRight**: Force requirement for a successful trial (right lever)
-* int **ratioLeft**: Number of presses required for a successful trial (left lever)
-* int **ratioRight**: Number of presses required for a successful trial (right lever)
-* int **hold_timeLeft**: Required holding time (of lever press) for a successful trial (left lever)
-* int **hold_timeRight**: Required holding time (of lever press) for a successful trial (right lever)
-* int **pressLengthLeft**: Current uninterrupted lever holding time (updated by SenseLeft(), left lever)
-* int **pressLengthRight**: Current uninterrupted lever holding time (updated by SenseRight(), right lever)
-
-
 
  
 
@@ -51,4 +26,25 @@ FORCE2 code is written in C++ (examples are written in Arduino).
 
 ## API
 
+### Core Functions
 
+* begin(): Initializes all pins, loads the settings, creates new data file, and initializes the levers. 
+* run(bool log_data): Senses the levers, updates the display with lever and trial values. If log_data is true, it logs data to the SD card.
+* readPoke(): Checks whether the nosepoke has been activated.
+* DispenseLeft(): Opens the left pump to dispense a drop of liquid.
+* DispenseRight(): Opens the right pump to dispense a drop of liquid.
+* Tone(): Plays a tone for 200 ms.
+
+### Core variables
+
+* int **trial_window**: Time window (in milliseconds) after the nosepoke in which a trial can be completed
+* int **trial_start**: Time of nosepoke activation
+* int **trial_length**: Time since nosepoke activation
+* int **reqLeft**: Force requirement for a successful trial (left lever)
+* int **reqRight**: Force requirement for a successful trial (right lever)
+* int **ratioLeft**: Number of presses required for a successful trial (left lever)
+* int **ratioRight**: Number of presses required for a successful trial (right lever)
+* int **hold_timeLeft**: Required holding time (of lever press) for a successful trial (left lever)
+* int **hold_timeRight**: Required holding time (of lever press) for a successful trial (right lever)
+* int **pressLengthLeft**: Current uninterrupted lever holding time (updated by SenseLeft(), left lever)
+* int **pressLengthRight**: Current uninterrupted lever holding time (updated by SenseRight(), right lever)
