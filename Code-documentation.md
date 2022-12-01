@@ -1,4 +1,4 @@
-# Welcome to the FORCE2 library documentation.
+# Overview of the FORCE2 library.
 
 FORCE2 source code is written in C++ (examples are written in Arduino). The main goal of the library is to provide the essential definitions and functions to create highly flexible behavioral paradigms. Broadly, the definitions and functions are divided into four parts: Lever, Dispensing, Logging, and Trial. Here is a brief description of each part. A comprehensive description and documentation of these variables and functions can be found in the API.
 
