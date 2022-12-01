@@ -1,1 +1,0 @@
-There are two methods to install the Arduino library. From the Arduino library manager and by cloning this repository. We strongly advise to use the library manager.
