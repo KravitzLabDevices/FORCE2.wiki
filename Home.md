@@ -1,1 +1,1 @@
-The FORCE2 library is an Arduino library to control the FORCE2 (link) device. This wiki includes instructions on how to install and use the library as well as a comprehensive code documentation.
+The FORCE2 library is an Arduino library to control the FORCE2 (link) device. This wiki includes instructions on how to install and use the library, documentation of the library including tutorials and how-to guides, and a section of known bugs and plans for new features.
