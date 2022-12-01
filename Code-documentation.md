@@ -35,6 +35,10 @@ Functions to log data to the SD card. Currently (12/1/22) neither the licking da
 
 ## Example
 
+
+
+# API
+
 ## Pin definitions
 
 |    Name     | Pin id (Adafruit M4 express)    | Hardware               |
@@ -53,9 +57,7 @@ Functions to log data to the SD card. Currently (12/1/22) neither the licking da
 | POKE        |  17 (A3)                        | Nosepoke               |
 | BEEPER      |  19 (A5)                        | Beeper                 |
 
-## API
-
-### Core Functions
+## Core Functions
 
 * begin(): Initializes all pins, loads the settings, creates new data file, and initializes the levers. 
 * run(bool log_data): Senses the levers, updates the display with lever and trial values. If log_data is true, it logs data to the SD card.
@@ -64,7 +66,7 @@ Functions to log data to the SD card. Currently (12/1/22) neither the licking da
 * DispenseRight(): Opens the right pump to dispense a drop of liquid.
 * Tone(): Plays a tone for 200 ms.
 
-### Core variables
+## Core variables
 
 * int **trial_window**: Time window (in milliseconds) after the nosepoke in which a trial can be completed
 * int **trial_start**: Time of nosepoke activation
