@@ -1,24 +1,24 @@
 # Welcome to the FORCE2 library documentation.
 
-FORCE2 source code is written in C++ (examples are written in Arduino).
+FORCE2 source code is written in C++ (examples are written in Arduino). The main goal of the library is to provide the essential definitions and functions to create highly flexible behavioral paradigms. Broadly, the definitions and functions are divided into four parts: Lever, Dispensing, Logging, and Trial. Here is a brief description of each part. A comprehensive description and documentation of these variables and functions can be found in the API.
 
-## Overview of the library
+**Trial**
 
-The main goal of the library is to provide the essential definitions and functions to create highly flexible behavioral paradigms. Broadly, the definitions and functions are divided into four parts: Lever, Dispensing, Logging, and Trial. Here is a brief description of each part. A comprehensive description and documentation of these variables and functions can be found in the API.
-
-### Trial
 Functions and variables that control multiple aspects of the trial. These are the most customizable and relevant for the end user. Here are some examples of variables that may be modified:
 
 1. force.reqLeft : Minimum force required on the left lever for a successful left press.
 2. force.trial_window : Time after the center poke in which a trial is available (i.e. levers are sensing and mice can get a reward)
 
-### Lever
+**Lever**
+
 These functions configure the basic functionality of the FORCE2 levers, such as calibration, taring and sensing.
 
-### Dispensing
+**Dispensing**
+
 Functions that control the liquid dispensing, priming the syringe and flushing the liquid for cleaning. Customizable variables include the amount of liquid being dispensed. 
 
-### Logging
+**Logging**
+
 Functions to log data to the SD card. Currently (12/1/22) neither the licking data nor the force press profile are being logged. This will change in future updates. Here is an example of what the .csv file looks like: [INSERT IMAGE]
 
 ## Quick Guide
