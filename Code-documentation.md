@@ -21,9 +21,9 @@ Functions that control the liquid dispensing, priming the syringe and flushing t
 
 Functions to log data to the SD card. Currently (12/1/22) neither the licking data nor the force press profile are being logged. This will change in future updates. Here is an example of what the .csv file looks like: [INSERT IMAGE]
 
-## Quick Guide
+# Tutorial
 
-## Tutorials
+# How-to Guides
 ### Creating a behavioral program.
 
 *Must-do*
